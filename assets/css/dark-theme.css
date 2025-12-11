@@ -1,0 +1,58 @@
+/* Dark theme variables and styles */
+body.dark-theme {
+    /* Define dark theme colors */
+    --primary-bg-color: #111;
+    --primary-text-color: #f8f9fa;
+    --header-bg-color: #111;
+    --link-color: #9453dd;
+    --sidebar-bg-color: #222;
+    --box-shadow-color: rgba(255, 255, 255, 0.1);
+
+    /* Apply dark colors to the main elements */
+    background-color: var(--primary-bg-color);
+    color: var(--primary-text-color);
+}
+
+body.dark-theme #header {
+    background-color: var(--header-bg-color);
+    box-shadow: 0 1px 0 0 var(--box-shadow-color);
+    color: #9fa3a6;
+}
+
+body.dark-theme #sidebar {
+    background-color: var(--sidebar-bg-color);
+}
+
+body.dark-theme #wrapper {
+    background-color: var(--primary-bg-color);
+}
+
+body.dark-theme a {
+    color: var(--link-color);
+}
+
+/* Adjust button and other elements for better contrast */
+body.dark-theme .button {
+    background: #9453dd;
+    color: #f8f9fa;
+    border-color: #666;
+}
+
+body.dark-theme .button:hover,
+body .dark-theme a:hover {
+    background: #111;
+    color: #ae71f5 !important;
+}
+
+/* Add more selectors here to style other elements */
+/* For example, if you have specific article cards: */
+body.dark-theme .posts article {
+    background-color: #111;
+    border-color: #555555;
+}
+
+.dark-theme h1,
+.dark-theme h2,
+.dark-theme strong {
+    color: white
+}
